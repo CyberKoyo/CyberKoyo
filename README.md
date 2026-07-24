@@ -3,21 +3,20 @@
 ## About Me
 I'm a college freshman starting on my journey to break into cybersecurity. These repos is mainly to document my personal projects. It will include documentations of networking projects composed of pdfs, python scripts for different functions, and documentation about my homelabbing/virtualization journey. Enjoy!
 
+## [Simulated Pentest Writeups](https://github.com/CyberKoyo/Pentest_Writeups)
 
-## Networking Documentation
-### [Home Network Security Audit](https://github.com/CyberKoyo/Home-Network-Security-Audit)
-
-Conducted full security audit of home network, identifying vulnerabilities and implementing industry-standard remediation measures. This project demonstrates hands-on experience with network security, router administration, and professional documentation practices.
+Documentation on every HacktheBox/TryHackMe machine that I've managed to compromise. Includes publicly-available PoCs and nmap scans of targets as well.
 
 ## Python Functions
 
+### [Hash Searcher](https://github.com/CyberKoyo/Hash-Searcher)
+
+Created a tool that pulls data from VirusTotal, AbuseIPDB, and OTX APIs for malware information.
 
 ### [Password Password Checker](https://github.com/CyberKoyo/Python-Password-Checker)
 
 Created a function that takes an inputted password, checks it for a capital letter, number, and special character and repeats if it doesn't contain that.
 
-### [Hash Searcher](https://github.com/CyberKoyo/Hash-Searcher)
-Created a tool that pulls data from VirusTotal, AbuseIPDB, and OTX APIs for malware information.
 
 ## Homelabbing/Virtualization
 
@@ -35,4 +34,10 @@ Configured FlareVM and Remnux VMs to safely reverse engineer, analyze, and deplo
 ### WireGuard
 
 Configured a self-hosted VPN to access my homelab from outside my home LAN.
+
+## Networking Documentation
+### [Home Network Security Audit](https://github.com/CyberKoyo/Home-Network-Security-Audit)
+
+Conducted full security audit of home network, identifying vulnerabilities and implementing industry-standard remediation measures. This project demonstrates hands-on experience with network security, router administration, and professional documentation practices.
+
 
