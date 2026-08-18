@@ -9,7 +9,7 @@ I'm a college sophomore starting on my journey to break into cybersecurity. Thes
 
 Documentation on every HacktheBox/TryHackMe machine that I've managed to compromise. Includes publicly-available PoCs and nmap scans of targets as well.
 
-## Python Functions
+## Developer Projects
 
 ### [Smart MCPwall](https://github.com/CyberKoyo/ChainWatch_Implementation)
 
