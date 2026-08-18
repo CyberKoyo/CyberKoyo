@@ -3,11 +3,17 @@
 ## About Me
 I'm a college sophomore starting on my journey to break into cybersecurity. These repos is mainly to document my personal projects. It will include documentations of networking projects composed of pdfs, python scripts for different functions, and documentation about my homelabbing/virtualization journey. Enjoy!
 
-## [Simulated Pentest Writeups](https://github.com/CyberKoyo/Pentest_Writeups)
+## Pentesting Work
+
+### [Simulated Pentest Writeups](https://github.com/CyberKoyo/Pentest_Writeups)
 
 Documentation on every HacktheBox/TryHackMe machine that I've managed to compromise. Includes publicly-available PoCs and nmap scans of targets as well.
 
 ## Python Functions
+
+### [Smart MCPwall](https://github.com/CyberKoyo/ChainWatch_Implementation)
+
+Documentation on my internship project for the Air Force Research Lab: Smart MCPwall. An implementation of the Chainwatch paper's proposal - a MCP server/client firewall that blocks multi-step attacks using a Hidden Markov Model. XGBoost implementation was also explored.
 
 ### [Hash Searcher](https://github.com/CyberKoyo/Hash-Searcher)
 
