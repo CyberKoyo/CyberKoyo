@@ -15,9 +15,9 @@ Documentation on every HacktheBox/TryHackMe machine that I've managed to comprom
 
 Documentation on my internship project for the Air Force Research Lab: Smart MCPwall. An implementation of the Chainwatch paper's proposal - a MCP server/client firewall that blocks multi-step attacks using a Hidden Markov Model. XGBoost implementation was also explored.
 
-### [Hash Searcher](https://github.com/CyberKoyo/Hash-Searcher)
+### [IOC Inquest](https://github.com/CyberKoyo/IOC-Inquest)
 
-Created a tool that pulls data from VirusTotal, AbuseIPDB, and OTX APIs for malware information.
+Created a tool that pulls data from 11 OSINT sources for malware, domain, and IP information.
 
 ### [Password Password Checker](https://github.com/CyberKoyo/Python-Password-Checker)
 
