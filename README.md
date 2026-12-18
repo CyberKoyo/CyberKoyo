@@ -7,9 +7,6 @@ I build detection, threat-intelligence, and AI-agent security tools, and I'm wor
 [LinkedIn](https://www.linkedin.com/in/koyo-keiter-20962b37a/) · koyo.keiter@gmail.com
 
 ---
-## Prior Experience
-
-[**SmartMCPwall**](https://github.com/CyberKoyo/SmartMCPwall) - Session-level firewall for AI agent tool calls (MCP). Implements the ChainWatch paper with a Hidden Markov Model and 5 sequential rules. Built at AFRL. It caught 74 of 76 successful AgentDojo attacks (97.4%) at a 10.5% false-positive rate; 3.9 ms median per call. The README also documents what didn't hold up (rule R2's false-positive rate, R5 untested).
 
 ## Featured projects
 
@@ -19,6 +16,13 @@ I build detection, threat-intelligence, and AI-agent security tools, and I'm wor
 | [**IOC-Inquest**](https://github.com/CyberKoyo/IOC-Inquest) | Async Python CLI that checks hashes, IPs, domains, and URLs across 11 OSINT sources, with offline static analysis (PE, YARA, Office/PDF). | 960+ tests, CI on Python 3.10 and 3.12; reports in JSON, PDF, CSV, Markdown, MISP, and STIX. |
 | [**SIEM-Simulation**](https://github.com/CyberKoyo/SIEM-Simulation) | Wazuh SOC lab on Proxmox with pfSense segmentation, a Windows domain, Sysmon, and Kali attacks mapped to MITRE ATT&CK. | Detected T1110, T1059.001, T1547.001; wrote a custom rule for an encoded-PowerShell gap. |
 
+Research experience
+Cybersecurity Research Intern, Air Force Research Laboratory (July–August 2026)
+
+SmartMCPwall is a session-level firewall for AI agent tool calls (Model Context Protocol). I implemented the ChainWatch paper with a Hidden Markov Model and 5 sequential rules.
+
+Caught 74 of 76 successful AgentDojo attacks (97.4%) at a 10.5% false-positive rate, with 3.9 ms median latency per call.
+The README documents what didn't hold up, including rule R2's false-positive rate and rule R5, which no benchmark could test.
 
 ## Also here
 
