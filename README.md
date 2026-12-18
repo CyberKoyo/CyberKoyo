@@ -1,49 +1,35 @@
-# Cybersecurity Projects Portfolio
+# Koyo Keiter (CyberKoyo)
 
-## About Me
-I'm a college sophomore starting on my journey to break into cybersecurity. These repos is mainly to document my personal projects. It will include documentations of networking projects composed of pdfs, python scripts for different functions, and documentation about my homelabbing/virtualization journey. Enjoy!
+CS student at **Stony Brook University** (B.S. Computer Science, cybersecurity specialization) in New York. CompTIA Security+ (June 2026). Former cybersecurity research intern at the **Air Force Research Laboratory**.
 
-## Pentesting Work
+I build detection, threat-intelligence, and AI-agent security tools, and I'm working toward penetration testing and red teaming (HackTheBox CPTS path).
 
-### [Simulated Pentest Writeups](https://github.com/CyberKoyo/Pentest_Writeups)
+[LinkedIn](https://www.linkedin.com/in/koyo-keiter-20962b37a/) · koyo.keiter@gmail.com
 
-Documentation on every HacktheBox/TryHackMe machine that I've managed to compromise. Includes publicly-available PoCs and nmap scans of targets as well.
+---
+## Prior Experience
 
-## Developer Projects
+[**SmartMCPwall**](https://github.com/CyberKoyo/SmartMCPwall) - Session-level firewall for AI agent tool calls (MCP). Implements the ChainWatch paper with a Hidden Markov Model and 5 sequential rules. Built at AFRL. It caught 74 of 76 successful AgentDojo attacks (97.4%) at a 10.5% false-positive rate; 3.9 ms median per call. The README also documents what didn't hold up (rule R2's false-positive rate, R5 untested).
 
-### [Smart MCPwall](https://github.com/CyberKoyo/ChainWatch_Implementation)
+## Featured projects
 
-Documentation on my internship project for the Air Force Research Lab: Smart MCPwall. An implementation of the Chainwatch paper's proposal - a MCP server/client firewall that blocks multi-step attacks using a Hidden Markov Model. XGBoost implementation was also explored.
-
-### [IOC Inquest](https://github.com/CyberKoyo/IOC-Inquest)
-
-Created a tool that pulls data from 11 OSINT sources for malware, domain, and IP information.
-
-### [Password Password Checker](https://github.com/CyberKoyo/Python-Password-Checker)
-
-Created a function that takes an inputted password, checks it for a capital letter, number, and special character and repeats if it doesn't contain that.
+| Project | What it is | Highlights |
+|---|---|---|
+| [**Cloud_Security**](https://github.com/CyberKoyo/Cloud_Security) | AWS auto-remediation: CloudTrail → EventBridge → Lambda fixes risky changes in seconds, all in Terraform, with GuardDuty alerts enriched by IOC-Inquest and detections in Wazuh. | Fixed 29 of 30 simulated attacks (3.6–7.3 s median); Security Hub CIS score 58% → 78%; the missed case is documented. |
+| [**IOC-Inquest**](https://github.com/CyberKoyo/IOC-Inquest) | Async Python CLI that checks hashes, IPs, domains, and URLs across 11 OSINT sources, with offline static analysis (PE, YARA, Office/PDF). | 960+ tests, CI on Python 3.10 and 3.12; reports in JSON, PDF, CSV, Markdown, MISP, and STIX. |
+| [**SIEM-Simulation**](https://github.com/CyberKoyo/SIEM-Simulation) | Wazuh SOC lab on Proxmox with pfSense segmentation, a Windows domain, Sysmon, and Kali attacks mapped to MITRE ATT&CK. | Detected T1110, T1059.001, T1547.001; wrote a custom rule for an encoded-PowerShell gap. |
 
 
-## Homelabbing/Virtualization
+## Also here
 
-### [Windows AD](https://github.com/CyberKoyo/Windows-Active-Directory-Simulation)
+- [**Malware-Analysis**](https://github.com/CyberKoyo/Malware-Analysis): static and dynamic analysis of a MalwareBazaar sample in an isolated REMnux/FLARE-VM lab.
+- [**Home-Network-Security-Audit**](https://github.com/CyberKoyo/Home-Network-Security-Audit): audit and hardening of a home network.
+- **Pentest writeups:** HackTheBox and TryHackMe machines with Nmap scans, exploits, and reports. (Available on request.)
 
-Configured a Windows 2022 Server with a Windows 11 Client to simulate a real-work environment.
+## Skills
 
-### [SIEM Simulation Lab](https://github.com/CyberKoyo/SIEM-Simulation)
+**Languages:** Python, C++, PowerShell, SQL, Bash
+**Security:** detection engineering, SIEM (Wazuh), threat intelligence, OSINT automation, MITRE ATT&CK, malware analysis, AI/LLM agent security
+**Cloud and systems:** AWS, Terraform, Linux, Docker, Active Directory, pfSense, Proxmox
 
-Configured 3 VMs: Ubuntu server, Kali Linux, Windows 11 which displays logs from Windows 11 VM on Wazuh service hosted on Ubuntu while conducting MITRE ATT&CK techniques on it from Kali Linux.
-
-### [Malware Analysis](https://github.com/CyberKoyo/Malware-Analysis/tree/main)
-
-Configured FlareVM and Remnux VMs to safely reverse engineer, analyze, and deploy malware samples from MalwareBazaar.
-### WireGuard
-
-Configured a self-hosted VPN to access my homelab from outside my home LAN.
-
-## Networking Documentation
-### [Home Network Security Audit](https://github.com/CyberKoyo/Home-Network-Security-Audit)
-
-Conducted full security audit of home network, identifying vulnerabilities and implementing industry-standard remediation measures. This project demonstrates hands-on experience with network security, router administration, and professional documentation practices.
-
-
+*Currently: working through CPTS prep and building out offensive-security writeups.*
